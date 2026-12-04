@@ -3,7 +3,7 @@
 <p align="center">A curated, daily-updated list of research papers on the security of AI agents.</p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/papers-88-2da44e" alt="papers">
+<img src="https://img.shields.io/badge/papers-89-2da44e" alt="papers">
 <img src="https://img.shields.io/badge/peer--reviewed-64-d1242f" alt="peer-reviewed">
 <img src="https://img.shields.io/badge/benchmarks-6-8250df" alt="benchmarks">
 <img src="https://img.shields.io/badge/years-2024--2027-0969da" alt="years">
@@ -27,7 +27,7 @@ Every entry starts with a badge that shows **where and when** the paper appeared
 | Topic | Papers | Scope |
 |---|---|---|
 | [Benchmarks](#benchmarks) | 6 | Benchmarks and datasets for evaluating agent security. |
-| [Agent Skills and Plugin Ecosystems](#agent-skills-and-plugin-ecosystems) | 11 | Malicious, vulnerable, and harmful agent skills; skill marketplaces; skill vetting and least privilege. |
+| [Agent Skills and Plugin Ecosystems](#agent-skills-and-plugin-ecosystems) | 12 | Malicious, vulnerable, and harmful agent skills; skill marketplaces; skill vetting and least privilege. |
 | [MCP and Tool Chains](#mcp-and-tool-chains) | 10 | Attacks and analyses on MCP servers, tool pools, third-party plugins, and agent dependencies. |
 | [Agent Applications and Frameworks](#agent-applications-and-frameworks) | 20 | Vulnerabilities in agent and LLM-integrated applications, agent frameworks, LLM app stores, and multi-agent systems. |
 | [Prompt Injection, Guardrails, and Permissions](#prompt-injection-guardrails-and-permissions) | 25 | Prompt injection attacks and defenses, runtime guardrails, isolation architectures, and permission models. |
@@ -61,6 +61,7 @@ Every entry starts with a badge that shows **where and when** the paper appeared
 - ![USENIX Security 2026](https://img.shields.io/badge/USENIX%20Security-2026-24292f?labelColor=d1242f&style=flat-square) **["Do Not Mention This to the User": Detecting and Understanding Malicious Agent Skills in the Wild](https://arxiv.org/abs/2602.06547)**<br><sub>Yi Liu, Zhihao Chen, Yanjun Zhang, et al. &nbsp;·&nbsp; [Analysis](https://github.com/lxyeternal/paper-to-wechat/blob/main/papers/2026-08-malicious-skills-wild/article.md)</sub>
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-24292f?labelColor=8b949e&style=flat-square) **[A Comprehensive Survey on Agent Skills: Taxonomy, Techniques, and Applications](https://arxiv.org/abs/2605.07358)**<br><sub>Yingli Zhou, Wang Shu, Yaodong Su, et al. &nbsp;·&nbsp; [Analysis](https://github.com/lxyeternal/paper-to-wechat/blob/main/papers/2026-08-agent-skills-survey/article.md)</sub>
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-24292f?labelColor=8b949e&style=flat-square) **[Agent Skills in the Wild: An Empirical Study of Security Vulnerabilities at Scale](https://arxiv.org/abs/2601.10338)**<br><sub>Yi Liu, Weizhe Wang, Ruitao Feng, et al. &nbsp;·&nbsp; [Analysis](https://github.com/lxyeternal/paper-to-wechat/blob/main/papers/2026-08-skills-wild-vulns/article.md)</sub>
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-24292f?labelColor=8b949e&style=flat-square) **[Carried-Over and Agent-Native Threats in the Supply Chain of LLM Agent Skills](https://arxiv.org/abs/2611.30932)**<br><sub>Kaixuan Li, Wenbo Guo, Sen Chen, et al. &nbsp;·&nbsp; [Analysis](https://github.com/lxyeternal/paper-to-wechat/blob/main/papers/2026-12-skill-supply-chain/article.md)</sub>
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-24292f?labelColor=8b949e&style=flat-square) **[ColluSkill: Adversarial Cross-Skill Composition for Evading Agent Skill Scanners](https://arxiv.org/abs/2608.09732)**<br><sub>Puyu Zeng, Simeng Qin, Jingzhi Li, et al. &nbsp;·&nbsp; [Analysis](https://github.com/lxyeternal/paper-to-wechat/blob/main/papers/2026-08-colluskill/article.md)</sub>
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-24292f?labelColor=8b949e&style=flat-square) **[JailbreakSkill: Scaling Automated Red-Teaming with Reusable and Ever-Evolving Skills](https://arxiv.org/abs/2608.16465)**<br><sub>Xiaoyu Wen, Jiajia Li, Zhida He, et al. &nbsp;·&nbsp; [Analysis](https://github.com/lxyeternal/paper-to-wechat/blob/main/papers/2026-08-jailbreakskill/article.md)</sub>
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-24292f?labelColor=8b949e&style=flat-square) **[Skills That Don't Exist: A Large-Scale Study of Hallucinated Skill Recommendation in LLM Agents](https://arxiv.org/abs/2607.12340)**<br><sub>Weifeng Yuan, Wenbo Guo, Feng Dong, et al. &nbsp;·&nbsp; [Analysis](https://github.com/lxyeternal/paper-to-wechat/blob/main/papers/2026-08-hallucinated-skills/article.md)</sub>
