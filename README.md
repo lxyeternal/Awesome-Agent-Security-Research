@@ -180,6 +180,7 @@ Every entry starts with a badge that shows **where and when** the paper appeared
 
 ### 2026
 
+- ![EuroS&PW 2026](https://img.shields.io/badge/EuroS%26PW-2026-24292f?labelColor=d1242f&style=flat-square) **[The Interlocutor Effect: Why LLMs Leak More Personal Data to Agents Than Humans](https://doi.org/10.1109/eurospw72509.2026.00008)**<br><sub>Faouzi El Yagoubi, Godwin Badu-Marfo, Ranwa Al Mallah &nbsp;·&nbsp; [arXiv:2606.09844](https://arxiv.org/abs/2606.09844) &nbsp;·&nbsp; [Code](https://github.com/yagobski/interlocutor-effect)</sub>
 - ![CCS 2026](https://img.shields.io/badge/CCS-2026-24292f?labelColor=d1242f&style=flat-square) **[A Large-scale Measurement of In-Page Prompt Injections Against LLM Web Agents](https://www.sigsac.org/ccs/CCS2026/program/accepted-papers.html)**<br><sub>Soheil Khodayari, Xuenan Zhang, Bhupendra Acharya, et al.</sub>
 - ![CCS 2026](https://img.shields.io/badge/CCS-2026-24292f?labelColor=d1242f&style=flat-square) **[Mind the Gap: Action Rebinding Attacks against Android GUI Agents](https://arxiv.org/abs/2601.12349)**<br><sub>Yi Qian, Kunwei Qian, Xingbang He, et al.</sub>
 - ![S&P 2026](https://img.shields.io/badge/S%26P-2026-24292f?labelColor=d1242f&style=flat-square) **[Investigating the Impact of Dark Patterns on LLM-Based Web Agents](https://doi.org/10.1109/sp63933.2026.00042)**<br><sub>Devin Ersoy, Brandon Lee, Ananth Shreekumar, et al.</sub>
