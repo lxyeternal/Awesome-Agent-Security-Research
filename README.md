@@ -3,8 +3,8 @@
 <p align="center">A curated, daily-updated list of research papers on the security of AI agents.</p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/papers-89-2da44e" alt="papers">
-<img src="https://img.shields.io/badge/peer--reviewed-64-d1242f" alt="peer-reviewed">
+<img src="https://img.shields.io/badge/papers-90-2da44e" alt="papers">
+<img src="https://img.shields.io/badge/peer--reviewed-65-d1242f" alt="peer-reviewed">
 <img src="https://img.shields.io/badge/benchmarks-6-8250df" alt="benchmarks">
 <img src="https://img.shields.io/badge/years-2024--2027-0969da" alt="years">
 </p>
@@ -27,7 +27,7 @@ Every entry starts with a badge that shows **where and when** the paper appeared
 | Topic | Papers | Scope |
 |---|---|---|
 | [Benchmarks](#benchmarks) | 6 | Benchmarks and datasets for evaluating agent security. |
-| [Agent Skills and Plugin Ecosystems](#agent-skills-and-plugin-ecosystems) | 12 | Malicious, vulnerable, and harmful agent skills; skill marketplaces; skill vetting and least privilege. |
+| [Agent Skills and Plugin Ecosystems](#agent-skills-and-plugin-ecosystems) | 13 | Malicious, vulnerable, and harmful agent skills; skill marketplaces; skill vetting and least privilege. |
 | [MCP and Tool Chains](#mcp-and-tool-chains) | 10 | Attacks and analyses on MCP servers, tool pools, third-party plugins, and agent dependencies. |
 | [Agent Applications and Frameworks](#agent-applications-and-frameworks) | 20 | Vulnerabilities in agent and LLM-integrated applications, agent frameworks, LLM app stores, and multi-agent systems. |
 | [Prompt Injection, Guardrails, and Permissions](#prompt-injection-guardrails-and-permissions) | 25 | Prompt injection attacks and defenses, runtime guardrails, isolation architectures, and permission models. |
@@ -52,6 +52,10 @@ Every entry starts with a badge that shows **where and when** the paper appeared
 ## Agent Skills and Plugin Ecosystems
 
 > Malicious, vulnerable, and harmful agent skills; skill marketplaces; skill vetting and least privilege.
+
+### 2027
+
+- ![USENIX Security 2027](https://img.shields.io/badge/USENIX%20Security-2027-24292f?labelColor=d1242f&style=flat-square) **[What You Scan Is Not What You Consume: Charset-Induced Smuggling in LLM Application Pipelines](https://arxiv.org/abs/2612.10582)**<br><sub>Zhongpu Chen, Rujin Liang, Zhenzhu Chen, et al. &nbsp;·&nbsp; [Analysis](https://github.com/lxyeternal/paper-to-wechat/blob/main/papers/2026-12-charset-smuggling/article.md)</sub>
 
 ### 2026
 
