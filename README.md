@@ -3,8 +3,8 @@
 <p align="center">A curated, daily-updated list of research papers on the security of AI agents.</p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/papers-96-2da44e" alt="papers">
-<img src="https://img.shields.io/badge/peer--reviewed-68-d1242f" alt="peer-reviewed">
+<img src="https://img.shields.io/badge/papers-97-2da44e" alt="papers">
+<img src="https://img.shields.io/badge/peer--reviewed-69-d1242f" alt="peer-reviewed">
 <img src="https://img.shields.io/badge/benchmarks-6-8250df" alt="benchmarks">
 <img src="https://img.shields.io/badge/years-2024--2027-0969da" alt="years">
 </p>
@@ -31,7 +31,7 @@ Every entry starts with a badge that shows **where and when** the paper appeared
 | [MCP and Tool Chains](#mcp-and-tool-chains) | 10 | Attacks and analyses on MCP servers, tool pools, third-party plugins, and agent dependencies. |
 | [Agent Applications and Frameworks](#agent-applications-and-frameworks) | 24 | Vulnerabilities in agent and LLM-integrated applications, agent frameworks, LLM app stores, and multi-agent systems. |
 | [Prompt Injection, Guardrails, and Permissions](#prompt-injection-guardrails-and-permissions) | 25 | Prompt injection attacks and defenses, runtime guardrails, isolation architectures, and permission models. |
-| [Agents on the Web and Privacy](#agents-on-the-web-and-privacy) | 13 | Web and mobile agents, agents misused as attackers, detecting and deterring agents, content manipulation, and privacy leakage. |
+| [Agents on the Web and Privacy](#agents-on-the-web-and-privacy) | 14 | Web and mobile agents, agents misused as attackers, detecting and deterring agents, content manipulation, and privacy leakage. |
 | [Surveys and SoKs](#surveys-and-soks) | 5 | Surveys, systematizations, and literature reviews of agent security. |
 
 ## Benchmarks
@@ -188,9 +188,9 @@ Every entry starts with a badge that shows **where and when** the paper appeared
 
 ### 2026
 
-- ![EuroS&PW 2026](https://img.shields.io/badge/EuroS%26PW-2026-24292f?labelColor=d1242f&style=flat-square) **[The Interlocutor Effect: Why LLMs Leak More Personal Data to Agents Than Humans](https://doi.org/10.1109/eurospw72509.2026.00008)**<br><sub>Faouzi El Yagoubi, Godwin Badu-Marfo, Ranwa Al Mallah &nbsp;·&nbsp; [arXiv:2606.09844](https://arxiv.org/abs/2606.09844) &nbsp;·&nbsp; [Code](https://github.com/yagobski/interlocutor-effect)</sub>
 - ![CCS 2026](https://img.shields.io/badge/CCS-2026-24292f?labelColor=d1242f&style=flat-square) **[A Large-scale Measurement of In-Page Prompt Injections Against LLM Web Agents](https://www.sigsac.org/ccs/CCS2026/program/accepted-papers.html)**<br><sub>Soheil Khodayari, Xuenan Zhang, Bhupendra Acharya, et al.</sub>
 - ![CCS 2026](https://img.shields.io/badge/CCS-2026-24292f?labelColor=d1242f&style=flat-square) **[Mind the Gap: Action Rebinding Attacks against Android GUI Agents](https://arxiv.org/abs/2601.12349)**<br><sub>Yi Qian, Kunwei Qian, Xingbang He, et al.</sub>
+- ![EuroS&P Workshop 2026](https://img.shields.io/badge/EuroS%26P%20Workshop-2026-24292f?labelColor=8250df&style=flat-square) **[The Interlocutor Effect: Why LLMs Leak More Personal Data to Agents Than Humans](https://doi.org/10.1109/eurospw72509.2026.00008)**<br><sub>Faouzi El Yagoubi, Godwin Badu-Marfo, Ranwa Al Mallah</sub>
 - ![S&P 2026](https://img.shields.io/badge/S%26P-2026-24292f?labelColor=d1242f&style=flat-square) **[Investigating the Impact of Dark Patterns on LLM-Based Web Agents](https://doi.org/10.1109/sp63933.2026.00042)**<br><sub>Devin Ersoy, Brandon Lee, Ananth Shreekumar, et al.</sub>
 - ![S&P 2026](https://img.shields.io/badge/S%26P-2026-24292f?labelColor=d1242f&style=flat-square) **[WebCloak: Characterizing and Mitigating Threats From LLM-Driven Web Agents as Intelligent Scrapers](https://doi.org/10.1109/sp63933.2026.00025)**<br><sub>Xinfeng Li, Tianze Qiu, Yingbin Jin, et al.</sub>
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-24292f?labelColor=8b949e&style=flat-square) **[AI Agents Enable Mass Profiling](https://arxiv.org/abs/2612.02638)**<br><sub>Daniel Paleka, Simon Lermen, Guy Galun, et al.</sub>
