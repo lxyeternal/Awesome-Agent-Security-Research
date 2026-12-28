@@ -3,8 +3,8 @@
 <p align="center">A curated, daily-updated list of research papers on the security of AI agents.</p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/papers-90-2da44e" alt="papers">
-<img src="https://img.shields.io/badge/peer--reviewed-65-d1242f" alt="peer-reviewed">
+<img src="https://img.shields.io/badge/papers-96-2da44e" alt="papers">
+<img src="https://img.shields.io/badge/peer--reviewed-68-d1242f" alt="peer-reviewed">
 <img src="https://img.shields.io/badge/benchmarks-6-8250df" alt="benchmarks">
 <img src="https://img.shields.io/badge/years-2024--2027-0969da" alt="years">
 </p>
@@ -29,9 +29,9 @@ Every entry starts with a badge that shows **where and when** the paper appeared
 | [Benchmarks](#benchmarks) | 6 | Benchmarks and datasets for evaluating agent security. |
 | [Agent Skills and Plugin Ecosystems](#agent-skills-and-plugin-ecosystems) | 13 | Malicious, vulnerable, and harmful agent skills; skill marketplaces; skill vetting and least privilege. |
 | [MCP and Tool Chains](#mcp-and-tool-chains) | 10 | Attacks and analyses on MCP servers, tool pools, third-party plugins, and agent dependencies. |
-| [Agent Applications and Frameworks](#agent-applications-and-frameworks) | 20 | Vulnerabilities in agent and LLM-integrated applications, agent frameworks, LLM app stores, and multi-agent systems. |
+| [Agent Applications and Frameworks](#agent-applications-and-frameworks) | 24 | Vulnerabilities in agent and LLM-integrated applications, agent frameworks, LLM app stores, and multi-agent systems. |
 | [Prompt Injection, Guardrails, and Permissions](#prompt-injection-guardrails-and-permissions) | 25 | Prompt injection attacks and defenses, runtime guardrails, isolation architectures, and permission models. |
-| [Agents on the Web and Privacy](#agents-on-the-web-and-privacy) | 11 | Web and mobile agents, agents misused as attackers, detecting and deterring agents, content manipulation, and privacy leakage. |
+| [Agents on the Web and Privacy](#agents-on-the-web-and-privacy) | 13 | Web and mobile agents, agents misused as attackers, detecting and deterring agents, content manipulation, and privacy leakage. |
 | [Surveys and SoKs](#surveys-and-soks) | 5 | Surveys, systematizations, and literature reviews of agent security. |
 
 ## Benchmarks
@@ -103,6 +103,7 @@ Every entry starts with a badge that shows **where and when** the paper appeared
 ### 2027
 
 - ![ICSE 2027](https://img.shields.io/badge/ICSE-2027-24292f?labelColor=0969da&style=flat-square) **[Automated Safety Analysis for Agentic Workflows](https://arxiv.org/abs/2611.28469)**<br><sub>Yanju Chen, Ying Li, Bosi Zhang, et al. &nbsp;·&nbsp; [Analysis](https://github.com/lxyeternal/paper-to-wechat/blob/main/papers/2026-11-apsis/article.md)</sub>
+- ![ICSE 2027](https://img.shields.io/badge/ICSE-2027-24292f?labelColor=0969da&style=flat-square) **[When AI Agrees Too Much: Manipulating Automated Code Review via Bias Injection](https://arxiv.org/abs/2603.18740)**<br><sub>Georgios Alexopoulos, Nikolaos Alexopoulos, Diomidis Spinellis, et al.</sub>
 
 ### 2026
 
@@ -113,12 +114,15 @@ Every entry starts with a badge that shows **where and when** the paper appeared
 - ![CCS 2026](https://img.shields.io/badge/CCS-2026-24292f?labelColor=d1242f&style=flat-square) **[MemPoison: Bypassing Selective Memory Mechanisms to Plant Backdoors in LLM Agents](https://arxiv.org/abs/2605.29960)**<br><sub>Hongtao Wang, Se Yang, Yu Chen, et al.</sub>
 - ![ICSE 2026](https://img.shields.io/badge/ICSE-2026-24292f?labelColor=0969da&style=flat-square) **[TaintP2X: Detecting Taint-Style Prompt-to-Anything Injection Vulnerabilities in LLM-Integrated Applications](https://conf.researchr.org/track/icse-2026/icse-2026-research-track#event-overview)**<br><sub>Junjie He, Shenao Wang, Yanjie Zhao, et al.</sub>
 - ![NDSS 2026](https://img.shields.io/badge/NDSS-2026-24292f?labelColor=d1242f&style=flat-square) **[Beyond Jailbreak: Unveiling Risks in LLM Applications Arising from Blurred Capability Boundaries](https://doi.org/10.14722/ndss.2026.242941)**<br><sub>Yunyi Zhang, Shibo Cui, Baojun Liu, et al.</sub>
+- ![NeurIPS 2026](https://img.shields.io/badge/NeurIPS-2026-24292f?labelColor=8250df&style=flat-square) **[AutoHoney: Automating, Deploying, and Evaluating Scheming Honeypots Across Production Codebases](https://arxiv.org/abs/2612.30191)**<br><sub>Martin Ciesielski-Listwan, Alyssia Jovellanos, Victoria Krakovna</sub>
+- ![NeurIPS 2026](https://img.shields.io/badge/NeurIPS-2026-24292f?labelColor=8250df&style=flat-square) **[Coding with the Enemy: Can Human Developers Detect AI Agent Sabotage?](https://arxiv.org/abs/2606.05647)**<br><sub>Jingheng Ye, Huiqi Zou, Simon Yu, et al.</sub>
 - ![S&P 2026](https://img.shields.io/badge/S%26P-2026-24292f?labelColor=d1242f&style=flat-square) **[LLMThief: Evaluating Configuration Leaking Risks in Commercial LLM App Stores](https://doi.org/10.1109/sp63933.2026.00195)**<br><sub>Pinji Chen, Jinlong Jiang, Jianjun Chen, et al.</sub>
 - ![USENIX Security 2026](https://img.shields.io/badge/USENIX%20Security-2026-24292f?labelColor=d1242f&style=flat-square) **[Autonomy Comes with Costs: Detecting Denial-of-Service Vulnerabilities Caused by Resource Abusing in LLM-based Agents](https://www.usenix.org/conference/usenixsecurity26/presentation/luo)**<br><sub>Jiaqi Luo, Jiarun Dai, Fengyu Liu, et al. &nbsp;·&nbsp; [Analysis](https://github.com/lxyeternal/paper-to-wechat/blob/main/papers/2026-12-agentdos/article.md)</sub>
 - ![USENIX Security 2026](https://img.shields.io/badge/USENIX%20Security-2026-24292f?labelColor=d1242f&style=flat-square) **[MASLeak: Investigating and Exposing Intellectual Property Leakage Vulnerabilities in Multi-Agent Systems](https://www.usenix.org/conference/usenixsecurity26/presentation/wang-liwen)**<br><sub>Liwen Wang, Wenxuan Wang, Shuai Wang, et al.</sub>
 - ![USENIX Security 2026](https://img.shields.io/badge/USENIX%20Security-2026-24292f?labelColor=d1242f&style=flat-square) **[When AIOps Become “AI Oops”: Subverting LLM-driven IT Operations via Telemetry Manipulation](https://arxiv.org/abs/2508.06394)**<br><sub>Dario Pasquini, Evgenios M. Kornaropoulos, Giuseppe Ateniese, et al. &nbsp;·&nbsp; [Analysis](https://github.com/lxyeternal/paper-to-wechat/blob/main/papers/2026-12-aiopsdoom/article.md)</sub>
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-24292f?labelColor=8b949e&style=flat-square) **[AgentLens: Graph-guided Security Auditing for LLM-based Agents](https://arxiv.org/abs/2611.34380)**<br><sub>Peizhuo Lv, Tao Chen, Mengya Shi, et al. &nbsp;·&nbsp; [Analysis](https://github.com/lxyeternal/paper-to-wechat/blob/main/papers/2026-11-agentlens/article.md)</sub>
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-24292f?labelColor=8b949e&style=flat-square) **[Coding Agents Propagate Vulnerabilities in Code Bases](https://arxiv.org/abs/2611.11455)**<br><sub>Chenhao Sun, Niels Mündler-Sasahara, Mark Vero, et al. &nbsp;·&nbsp; [Analysis](https://github.com/lxyeternal/paper-to-wechat/blob/main/papers/2026-11-agents-propagate-vulns/article.md)</sub>
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-24292f?labelColor=8b949e&style=flat-square) **[Malicious Thoughts: Compiling Malware into Language Models without Training](https://arxiv.org/abs/2612.26854)**<br><sub>William Fleshman, Joseph Lucas</sub>
 
 ### 2025
 
@@ -188,6 +192,8 @@ Every entry starts with a badge that shows **where and when** the paper appeared
 - ![CCS 2026](https://img.shields.io/badge/CCS-2026-24292f?labelColor=d1242f&style=flat-square) **[Mind the Gap: Action Rebinding Attacks against Android GUI Agents](https://arxiv.org/abs/2601.12349)**<br><sub>Yi Qian, Kunwei Qian, Xingbang He, et al.</sub>
 - ![S&P 2026](https://img.shields.io/badge/S%26P-2026-24292f?labelColor=d1242f&style=flat-square) **[Investigating the Impact of Dark Patterns on LLM-Based Web Agents](https://doi.org/10.1109/sp63933.2026.00042)**<br><sub>Devin Ersoy, Brandon Lee, Ananth Shreekumar, et al.</sub>
 - ![S&P 2026](https://img.shields.io/badge/S%26P-2026-24292f?labelColor=d1242f&style=flat-square) **[WebCloak: Characterizing and Mitigating Threats From LLM-Driven Web Agents as Intelligent Scrapers](https://doi.org/10.1109/sp63933.2026.00025)**<br><sub>Xinfeng Li, Tianze Qiu, Yingbin Jin, et al.</sub>
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-24292f?labelColor=8b949e&style=flat-square) **[AI Agents Enable Mass Profiling](https://arxiv.org/abs/2612.02638)**<br><sub>Daniel Paleka, Simon Lermen, Guy Galun, et al.</sub>
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-24292f?labelColor=8b949e&style=flat-square) **[ForgetMeNot: Auditing Memory Driven Privacy Risks in Commercial AI Agents](https://arxiv.org/abs/2611.29804)**<br><sub>Ismat Jarin, Tu Le, Athina Markopoulou</sub>
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-24292f?labelColor=8b949e&style=flat-square) **[GEOHunter: Mapping a Generative Engine Optimization Network in the Wild](https://arxiv.org/abs/2611.26564)**<br><sub>Sean Tang, Peiran Wang, Ying Li, et al. &nbsp;·&nbsp; [Analysis](https://github.com/lxyeternal/paper-to-wechat/blob/main/papers/2026-11-geohunter/article.md)</sub>
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-24292f?labelColor=8b949e&style=flat-square) **[Say Shibboleth: Fingerprinting the LLMs and Harnesses Behind Agentic Attacks](https://arxiv.org/abs/2611.12386)**<br><sub>Dario Pasquini, Reworr, Giuseppe Ateniese, et al. &nbsp;·&nbsp; [Analysis](https://github.com/lxyeternal/paper-to-wechat/blob/main/papers/2026-11-shibboleth/article.md)</sub>
 
