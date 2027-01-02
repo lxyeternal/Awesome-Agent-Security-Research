@@ -3,8 +3,8 @@
 <p align="center">A curated, daily-updated list of research papers on the security of AI agents.</p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/papers-97-2da44e" alt="papers">
-<img src="https://img.shields.io/badge/peer--reviewed-69-d1242f" alt="peer-reviewed">
+<img src="https://img.shields.io/badge/papers-98-2da44e" alt="papers">
+<img src="https://img.shields.io/badge/peer--reviewed-70-d1242f" alt="peer-reviewed">
 <img src="https://img.shields.io/badge/benchmarks-6-8250df" alt="benchmarks">
 <img src="https://img.shields.io/badge/years-2024--2027-0969da" alt="years">
 </p>
@@ -28,7 +28,7 @@ Every entry starts with a badge that shows **where and when** the paper appeared
 |---|---|---|
 | [Benchmarks](#benchmarks) | 6 | Benchmarks and datasets for evaluating agent security. |
 | [Agent Skills and Plugin Ecosystems](#agent-skills-and-plugin-ecosystems) | 13 | Malicious, vulnerable, and harmful agent skills; skill marketplaces; skill vetting and least privilege. |
-| [MCP and Tool Chains](#mcp-and-tool-chains) | 10 | Attacks and analyses on MCP servers, tool pools, third-party plugins, and agent dependencies. |
+| [MCP and Tool Chains](#mcp-and-tool-chains) | 11 | Attacks and analyses on MCP servers, tool pools, third-party plugins, and agent dependencies. |
 | [Agent Applications and Frameworks](#agent-applications-and-frameworks) | 24 | Vulnerabilities in agent and LLM-integrated applications, agent frameworks, LLM app stores, and multi-agent systems. |
 | [Prompt Injection, Guardrails, and Permissions](#prompt-injection-guardrails-and-permissions) | 25 | Prompt injection attacks and defenses, runtime guardrails, isolation architectures, and permission models. |
 | [Agents on the Web and Privacy](#agents-on-the-web-and-privacy) | 14 | Web and mobile agents, agents misused as attackers, detecting and deterring agents, content manipulation, and privacy leakage. |
@@ -80,6 +80,10 @@ Every entry starts with a badge that shows **where and when** the paper appeared
 ## MCP and Tool Chains
 
 > Attacks and analyses on MCP servers, tool pools, third-party plugins, and agent dependencies.
+
+### 2027
+
+- ![ICSE 2027](https://img.shields.io/badge/ICSE-2027-24292f?labelColor=0969da&style=flat-square) **[Agent Smith in Action: Internet-scale, Automated Security Analysis of MCP Tools](https://arxiv.org/abs/2611.36552)**<br><sub>Mingming Zha, Ying Li, Yuan Tian, et al.</sub>
 
 ### 2026
 
